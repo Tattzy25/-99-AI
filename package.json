@@ -4,6 +4,7 @@
   "version": "1.0.0",
   "private": true,
   "dependencies": {
+    "@upstash/redis": "^1.38.0",
     "@vercel/analytics": "^1.5.0",
     "ajv": "^6.12.6",
     "ajv-keywords": "^3.5.2",
@@ -18,7 +19,9 @@
     "react": "^18.2.0",
     "react-dom": "^18.2.0",
     "react-markdown": "^10.1.0",
-    "styled-components": "^5.3.11"
+    "styled-components": "^5.3.11",
+    "uuid": "^14.0.0",
+    "zod": "^4.4.3"
   },
   "browserslist": {
     "production": [
@@ -35,6 +38,11 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start"
+    "start": "next start",
+    "mcp:test": "node lib/mcp/test-mcp.mjs",
+    "mcp:test:local": "node lib/mcp/test-mcp.mjs http://localhost:3000"
+  },
+  "devDependencies": {
+    "typescript": "6.0.3"
   }
 }
